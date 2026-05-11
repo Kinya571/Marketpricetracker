@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "409691901634",
+    "project_id": "marketpricetracker-4a234",
+    "storage_bucket": "marketpricetracker-4a234.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409691901634:android:816e23d3b472624bd2355b",
+        "android_client_info": {
+          "package_name": "com.FarmersChoice.MarketPriceTracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPKN1cjYdBM_qSXrSGvF8VgoUKGZWaFpI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409691901634:android:ad3997e29091465dd2355b",
+        "android_client_info": {
+          "package_name": "com.kinya.marketpricetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPKN1cjYdBM_qSXrSGvF8VgoUKGZWaFpI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
